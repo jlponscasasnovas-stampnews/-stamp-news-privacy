@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="es">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Política de privacidad — Stamp News</title>
+<link rel="alternate" hreflang="en" href="/-stamp-news-privacy/">
+<link rel="alternate" hreflang="es" href="/-stamp-news-privacy/es/">
+<style>body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.6;color:#141414}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid #E6E6E6;padding-bottom:12px;margin-bottom:24px;flex-wrap:wrap}
+header a{color:#141414;font-weight:700;text-decoration:none;font-family:Georgia,serif;font-size:20px}
+.lang{font-size:14px;font-weight:600}.lang a{font-family:inherit;font-size:14px;color:#5C5C5C}.lang a[aria-current]{color:#141414;text-decoration:underline}
+h1{font-family:Georgia,serif;font-size:32px;line-height:1.15;margin:0 0 8px}h2{font-size:20px;margin:32px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+a{color:#B3121A}code{overflow-wrap:anywhere;background:#F2F2F2;padding:1px 6px;border-radius:4px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{overflow-wrap:anywhere;border:1px solid #E6E6E6;padding:8px;text-align:left;vertical-align:top}th{background:#F5F4F2}
+.pending{background:#FFF4CC;padding:0 4px}.meta{color:#4A4A4A;font-size:15px}
+footer{margin-top:48px;font-size:14px;color:#4A4A4A;border-top:1px solid #E6E6E6;padding-top:12px}
+:focus-visible{outline:3px solid #1A5FD0;outline-offset:2px}</style>
+</head>
+<body>
+<header><a href="/es/" aria-label="Inicio de Stamp News">STAMP NEWS</a>
+<p class="lang" aria-label="Idioma" style="margin:0"><a href="/-stamp-news-privacy/" hreflang="en" lang="en">EN</a> | <a href="/-stamp-news-privacy/es/" hreflang="es" lang="es" aria-current="true">ES</a></p></header>
+<main>
+<h1>Política de privacidad</h1>
+<p class="meta"><strong>Última actualización:</strong> <span class="pending">[fecha de publicación]</span> · Se aplica a la extensión Stamp News para Google Chrome (versión 2.3.2 y posteriores) y a la web de Stamp News.</p>
+
+<h2>1. Resumen</h2>
+<ul>
+<li>Tus Stamps (páginas guardadas, capturas, etiquetas y predicciones) se quedan <strong>en tu propio dispositivo</strong>. Nunca nos llegan.</li>
+<li>Para crear el análisis con IA, el título, el nombre del medio, la descripción y un fragmento breve de la página que estás viendo (como máximo 2.000 caracteres) se envían a Anthropic a través de nuestro servidor. No guardamos ese contenido.</li>
+<li>Solo conservamos un contador anónimo para aplicar el límite gratuito mensual, que se borra automáticamente a los 40 días aproximadamente.</li>
+<li>Sin cuentas, sin publicidad, sin analítica y sin rastreo, ni en la extensión ni en la web.</li>
+</ul>
+
+<h2>2. Responsable</h2>
+<p>El responsable del tratamiento es <span class="pending">[nombre del responsable — pendiente]</span>, desarrollador de Stamp News. Para cualquier cuestión de privacidad: <a href="mailto:privacy@stamp-news.com">privacy@stamp-news.com</a>.</p>
+
+<h2>3. A qué accede la extensión</h2>
+<p>Solo cuando abres la ventana de Stamp News en una página, y solo en esa página (la pestaña activa), la extensión lee:</p>
+<ul>
+<li>el título de la página, su dirección (URL) y el nombre del medio;</li>
+<li>la descripción y la imagen principal de la página (<code>og:description</code>, <code>og:image</code>), si existen;</li>
+<li>un fragmento breve del texto visible del artículo. Se excluyen menús, ofertas de suscripción, avisos de cookies y contenido oculto o difuminado;</li>
+<li>el idioma de la página;</li>
+<li>una captura de la parte visible de la pestaña, solo cuando pulsas «Stamp this page».</li>
+</ul>
+<p>La extensión no lee tu historial ni tus otras pestañas.</p>
+
+<h2>4. Para qué se usan los datos y con qué base legal</h2>
+<table>
+<thead><tr><th scope="col">Finalidad</th><th scope="col">Datos</th><th scope="col">Base legal (RGPD)</th></tr></thead>
+<tbody>
+<tr><td>Mostrar la vista previa de la página y crear un Stamp en tu dispositivo</td><td>Datos de la página y captura</td><td>Prestación del servicio que solicitas (art. 6.1.b). Ocurre en tu dispositivo; no recibimos nada.</td></tr>
+<tr><td>Generar el análisis con IA (resumen, tono, categoría, impacto, actores principales, etiquetas e ideas de predicción)</td><td>Título, nombre del medio, descripción, fragmento de hasta 2.000 caracteres, idioma de la página y cuánto texto estaba disponible</td><td>Prestación del servicio que solicitas (art. 6.1.b)</td></tr>
+<tr><td>Aplicar el límite gratuito (20 análisis al mes por instalación) y proteger el servicio de abusos y de costes excesivos</td><td>Identificador aleatorio de instalación y contadores anónimos</td><td>Interés legítimo en mantener un servicio gratuito disponible y sostenible (art. 6.1.f)</td></tr>
+<tr><td>Responder a tus mensajes</td><td>Tu correo y lo que nos escribas</td><td>Tu solicitud (art. 6.1.b) o interés legítimo (art. 6.1.f)</td></tr>
+</tbody>
+</table>
+
+<h2>5. Análisis con IA</h2>
+<h3>a) Análisis gratuito a través del servidor de Stamp News (opción por defecto)</h3>
+<ul>
+<li>Los datos del apartado 4 se envían a nuestro servidor (<code>stamp-news-api.stampnews520.workers.dev</code>, en Cloudflare Workers), que los reenvía a la API de Anthropic (<code>api.anthropic.com</code>) y devuelve el resultado a tu navegador.</li>
+<li>Nuestro servidor no guarda el contenido de la página ni el análisis. Solo registra el tipo de error, nunca el texto de la página.</li>
+<li>Para aplicar el límite mensual, la extensión crea un identificador aleatorio de instalación en tu dispositivo. El servidor guarda un contador asociado a ese identificador y al mes (se borra automáticamente a los 40 días aproximadamente) y un total diario de todos los usuarios (se borra a los 3 días). El identificador no está vinculado a tu nombre, correo ni cuenta.</li>
+</ul>
+<h3>b) Tu propia clave de la API de Anthropic (opcional)</h3>
+<p>Si introduces tu propia clave de Anthropic en los ajustes, no se usa nuestro servidor: los mismos datos se envían directamente desde tu navegador a <code>api.anthropic.com</code>, con cargo a tu cuenta de Anthropic. Tu clave se guarda solo en tu dispositivo y nunca nos llega.</p>
+<p>Si el análisis con IA no está disponible (por ejemplo, porque se ha alcanzado el límite mensual), la extensión usa un análisis básico por palabras clave que funciona solo en tu navegador.</p>
+
+<h2>6. Dónde se guardan los datos y durante cuánto tiempo</h2>
+<table>
+<thead><tr><th scope="col">Datos</th><th scope="col">Dónde</th><th scope="col">Cuánto tiempo</th></tr></thead>
+<tbody>
+<tr><td>Stamps, capturas, etiquetas, predicciones, ajustes, clave de API opcional e identificador de instalación</td><td>Tu dispositivo (<code>storage.local</code> de Chrome)</td><td>Hasta que los borres o desinstales la extensión</td></tr>
+<tr><td>Contador mensual por identificador de instalación</td><td>Nuestro servidor (Cloudflare)</td><td>Unos 40 días</td></tr>
+<tr><td>Total diario de todos los usuarios</td><td>Nuestro servidor (Cloudflare)</td><td>3 días</td></tr>
+<tr><td>Registros técnicos de las peticiones (como la dirección IP y la hora)</td><td>Cloudflare y GitHub, como proveedores de alojamiento</td><td>Periodos breves fijados por esos proveedores, para el funcionamiento y la seguridad</td></tr>
+<tr><td>Correos que nos envíes</td><td>Nuestro buzón</td><td>El tiempo necesario para responderte y hacer el seguimiento</td></tr>
+</tbody>
+</table>
+<p>Puedes exportar tus Stamps cuando quieras desde «My Stamps», en JSON o CSV. El archivo se crea en tu navegador y se guarda en tu dispositivo.</p>
+
+<h2>7. Proveedores y transferencias internacionales</h2>
+<p>No vendemos, alquilamos ni cedemos datos personales. Solo usamos estos proveedores para prestar el servicio:</p>
+<ul>
+<li><strong>Cloudflare, Inc.</strong> aloja nuestro servidor (Cloudflare Workers).</li>
+<li><strong>Anthropic PBC</strong> genera el análisis con IA. Su tratamiento de los datos se rige por sus condiciones comerciales y su política de privacidad.</li>
+<li><strong>GitHub, Inc.</strong> aloja la web y esta política (GitHub Pages).</li>
+</ul>
+<p>Estos proveedores tienen su sede en Estados Unidos, por lo que los datos pueden tratarse fuera del Espacio Económico Europeo. Estas transferencias se apoyan en las garantías que ofrece cada proveedor, como el Marco de Privacidad de Datos UE-EE. UU. o las cláusulas contractuales tipo de la Comisión Europea.</p>
+
+<h2>8. La web</h2>
+<p>La web de Stamp News no usa cookies, analítica ni rastreo, y no carga contenido de otros servidores: las tipografías, imágenes y vídeos se sirven desde la propia web. Está alojada en GitHub Pages, que puede registrar datos técnicos como tu dirección IP por motivos de seguridad, según la <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener" hreflang="en">declaración de privacidad de GitHub</a>.</p>
+
+<h2>9. Tus derechos</h2>
+<p>Puedes solicitar el acceso, la rectificación o la supresión de tus datos, la limitación del tratamiento, oponerte a él o pedir su portabilidad escribiendo a <a href="mailto:privacy@stamp-news.com">privacy@stamp-news.com</a>. La mayoría de tus datos están solo en tu dispositivo, donde los controlas directamente: puedes borrar Stamps en la extensión o desinstalarla. Como el identificador de instalación es aleatorio, no podemos relacionar los contadores del servidor contigo salvo que nos indiques tu identificador.</p>
+<p>También tienes derecho a presentar una reclamación ante una autoridad de protección de datos. En España es la <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos (AEPD)</a>.</p>
+
+<h2>10. Permisos que usa la extensión</h2>
+<ul>
+<li><code>storage</code>: para guardar en tu dispositivo tus Stamps, los ajustes, la clave de API opcional y el identificador de instalación.</li>
+<li><code>tabs</code> y <code>activeTab</code>: para leer la página que estás viendo al abrir la ventana de Stamp News, y para hacer la captura al guardarla.</li>
+<li><code>contextMenus</code>: para añadir «Open My Stamps» al menú del icono de la barra de herramientas.</li>
+<li><code>host_permissions</code> (<code>&lt;all_urls&gt;</code>): para que la extensión pueda leer la página que eliges guardar en cualquier medio.</li>
+</ul>
+
+<h2>11. Menores</h2>
+<p>Stamp News no está dirigido a menores de 14 años y no trata conscientemente sus datos.</p>
+
+<h2>12. Cambios</h2>
+<p>Si esta política cambia, la nueva versión se publicará en esta misma dirección con una nueva fecha de «Última actualización».</p>
+
+</main>
+<footer>STAMP NEWS · <a href="mailto:privacy@stamp-news.com">privacy@stamp-news.com</a></footer>
+</body>
+</html>

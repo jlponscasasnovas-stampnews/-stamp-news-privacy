@@ -1,134 +1,117 @@
-<!DOCTYPE html>
-<html lang="en"><head><meta http-equiv="Content-Type" content="text/html; charset=UTF-8">
-
-<meta name="viewport" content="width=device-width, initial-scale=1.0">
-<title>Stamp News — Privacy Policy</title>
-<style>
-  body { font-family: -apple-system, Segoe UI, Arial, sans-serif; max-width: 720px; margin: 40px auto; padding: 0 20px; line-height: 1.6; color: #222; }
-  h1 { font-size: 26px; }
-  h2 { font-size: 18px; margin-top: 32px; }
-  code { background: #f2f2f2; padding: 1px 6px; border-radius: 4px; font-size: 13px; }
-  footer { margin-top: 48px; font-size: 13px; color: #666; }
-</style>
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Privacy policy — Stamp News</title>
+<link rel="alternate" hreflang="en" href="/-stamp-news-privacy/">
+<link rel="alternate" hreflang="es" href="/-stamp-news-privacy/es/">
+<style>body{font-family:-apple-system,"Segoe UI",Roboto,Arial,sans-serif;max-width:760px;margin:0 auto;padding:24px 20px 64px;line-height:1.6;color:#141414}
+header{display:flex;justify-content:space-between;align-items:center;gap:16px;border-bottom:1px solid #E6E6E6;padding-bottom:12px;margin-bottom:24px;flex-wrap:wrap}
+header a{color:#141414;font-weight:700;text-decoration:none;font-family:Georgia,serif;font-size:20px}
+.lang{font-size:14px;font-weight:600}.lang a{font-family:inherit;font-size:14px;color:#5C5C5C}.lang a[aria-current]{color:#141414;text-decoration:underline}
+h1{font-family:Georgia,serif;font-size:32px;line-height:1.15;margin:0 0 8px}h2{font-size:20px;margin:32px 0 8px}h3{font-size:16px;margin:20px 0 6px}
+a{color:#B3121A}code{overflow-wrap:anywhere;background:#F2F2F2;padding:1px 6px;border-radius:4px;font-size:14px}
+table{border-collapse:collapse;width:100%;font-size:15px;margin:8px 0}th,td{overflow-wrap:anywhere;border:1px solid #E6E6E6;padding:8px;text-align:left;vertical-align:top}th{background:#F5F4F2}
+.pending{background:#FFF4CC;padding:0 4px}.meta{color:#4A4A4A;font-size:15px}
+footer{margin-top:48px;font-size:14px;color:#4A4A4A;border-top:1px solid #E6E6E6;padding-top:12px}
+:focus-visible{outline:3px solid #1A5FD0;outline-offset:2px}</style>
 </head>
 <body>
+<header><a href="/" aria-label="Stamp News home">STAMP NEWS</a>
+<p class="lang" aria-label="Language" style="margin:0"><a href="/-stamp-news-privacy/" hreflang="en" lang="en" aria-current="true">EN</a> | <a href="/-stamp-news-privacy/es/" hreflang="es" lang="es">ES</a></p></header>
+<main>
+<h1>Privacy policy</h1>
+<p class="meta"><strong>Last updated:</strong> <span class="pending">[publication date]</span> · Applies to the Stamp News extension for Google Chrome (version 2.3.2 and later) and to the Stamp News website.</p>
 
-<h1>Privacy Policy — Stamp News</h1>
-<p><strong>Last updated:</strong> November 21, 2026</p>
-
-<p>Stamp News ("the Extension") is a Chrome browser extension that lets users save
-("stamp") news pages they visit, along with an automatically generated summary,
-tags, and an optional personal prediction. This page explains what data the
-Extension accesses, how it is used, and how it is stored.</p>
-
-<h2>1. What data the Extension accesses</h2>
-<p>When you open the Extension's popup on a web page, it reads the following
-information from the currently active tab only, and only while the popup is open:</p>
+<h2>1. Summary</h2>
 <ul>
-  <li>The page title, URL, and hostname</li>
-  <li>The page's <code>og:description</code> / meta description, if present</li>
-  <li>A short excerpt of the visible article text (used to generate tags and a summary). From version 2.3.2,
-      menus, subscription offers, cookie notices and hidden or blurred content are left out</li>
-  <li>The page language, as declared by the page or detected from its text</li>
-  <li>The page's <code>og:image</code>, if present</li>
-  <li>A screenshot of the currently visible tab, taken only if you press "Stamp this page"</li>
-</ul>
-<p>The Extension does not access your browsing history as a list of past visits;
-it only reads the single page you are currently viewing, and only when you actively
-open the Extension's popup on that page.</p>
-
-<h2>2. How this data is used</h2>
-<p>The information above is used exclusively to:</p>
-<ul>
-  <li>Show you a preview of the current page inside the popup</li>
-  <li>Generate a short summary, sentiment label, category, tags, key actors, and
-      possible prediction suggestions for that page</li>
-  <li>Create a "stamp" (a saved record) if and only if you click "Stamp this page"</li>
+<li>Your Stamps (saved pages, screenshots, tags, predictions) stay <strong>on your own device</strong>. They are never sent to us.</li>
+<li>To create the AI analysis, the title, site name, description and a short excerpt of the page you are viewing (at most 2,000 characters) are sent through our server to Anthropic. We do not store that content.</li>
+<li>We keep only an anonymous counter to apply the free monthly limit, deleted automatically after about 40 days.</li>
+<li>No accounts, no advertising, no analytics and no tracking, in the extension or on the website.</li>
 </ul>
 
-<h2>3. Where this data is stored</h2>
-<p>All stamps you create are stored <strong>locally on your own device</strong>,
-using Chrome's <code>storage.local</code> API. From version 2.3.2 each new stamp also records how much of
-the article text was available for the analysis. This data is never transmitted to
-any server operated by the developer of this Extension. Uninstalling the Extension
-or clearing your browser's extension storage permanently deletes this data.</p>
-<p>From version 2.3 you can <strong>export your stamps</strong> from "My stamps" as a
-JSON backup or a CSV table. The export file is created entirely in your browser and
-saved on your own device; nothing is uploaded to the developer or to any other server.
-The Extension also remembers, locally on your device, the language and separator you
-choose for CSV exports.</p>
+<h2>2. Who is responsible</h2>
+<p>The data controller is <span class="pending">[name of the person responsible — pending]</span>, developer of Stamp News. Contact for any privacy matter: <a href="mailto:privacy@stamp-news.com">privacy@stamp-news.com</a>.</p>
 
-<h2>4. AI analysis</h2>
-<p>The Extension generates an AI-based analysis (summary, sentiment, impact, key actors,
-prediction ideas) of the page you are viewing. This works in one of two ways:</p>
-
-<h3 style="font-size:15px;margin-top:16px;">a) Free AI analysis through the Stamp News server (default)</h3>
+<h2>3. What the extension accesses</h2>
+<p>Only when you open the Stamp News popup on a page, and only for that page (the active tab), the extension reads:</p>
 <ul>
-  <li>The page title, site name, description and a short excerpt of the article text
-      (at most 2,000 characters) are sent to the Stamp News server
-      (<code>stamp-news-api.stampnews520.workers.dev</code>, hosted on Cloudflare Workers),
-      which forwards them to Anthropic's API (<code>api.anthropic.com</code>) to generate
-      the analysis and returns the result to your browser.</li>
-  <li>From version 2.3.2, the following technical information about that text is sent as well. These fields describe
-      the article text rather than directly identifying the user, and are used only so that the analysis
-      matches the text actually available:
-      <ul>
-        <li><code>pageLang</code>: the page language (for example <code>es</code>), so that the analysis is written in that language;</li>
-        <li><code>inputLevel</code>: how much of the article was available (the article text, a limited excerpt,
-            or only the headline and teaser);</li>
-        <li><code>truncatedByUs</code>: whether Stamp News shortened the text to the 2,000-character limit.</li>
-      </ul></li>
-  <li>To apply the monthly free-analysis limit, the Extension creates a random installation
-      identifier on your device. The server stores only a counter linked to this identifier
-      and the month (deleted automatically after about 40 days), plus a daily total.</li>
-  <li>The Stamp News server does not save the page content, the analysis, your stamps or any account
-      information in its database. The page data is used only to produce the analysis you requested.</li>
-  <li>Anthropic's handling of this data is governed by Anthropic's own privacy policy and terms.
-      As the hosting provider, Cloudflare may keep short-lived technical request logs (such as IP address
-      and time of request) for operating and securing the service.</li>
+<li>the page title, address (URL) and site name;</li>
+<li>the page description and main image (<code>og:description</code>, <code>og:image</code>), if present;</li>
+<li>a short excerpt of the visible article text. Menus, subscription offers, cookie notices and hidden or blurred content are left out;</li>
+<li>the page language;</li>
+<li>a screenshot of the visible part of the tab, taken only when you press “Stamp this page”.</li>
+</ul>
+<p>The extension does not read your browsing history or your other tabs.</p>
+
+<h2>4. How the data is used, and on what legal basis</h2>
+<table>
+<thead><tr><th scope="col">Purpose</th><th scope="col">Data</th><th scope="col">Legal basis (GDPR)</th></tr></thead>
+<tbody>
+<tr><td>Show the page preview and create a Stamp on your device</td><td>Page data and screenshot</td><td>Providing the service you request (Art. 6(1)(b)). This happens on your device; we receive nothing.</td></tr>
+<tr><td>Generate the AI analysis (summary, sentiment, category, impact, key actors, tags, prediction ideas)</td><td>Title, site name, description, excerpt of up to 2,000 characters, page language and how much of the text was available</td><td>Providing the service you request (Art. 6(1)(b))</td></tr>
+<tr><td>Apply the free limit (20 analyses per month per installation) and protect the service from abuse and excessive cost</td><td>Random installation identifier and anonymous counters</td><td>Legitimate interest in keeping a free service available and sustainable (Art. 6(1)(f))</td></tr>
+<tr><td>Answer your messages</td><td>Your email address and what you write to us</td><td>Your request (Art. 6(1)(b)) or legitimate interest (Art. 6(1)(f))</td></tr>
+</tbody>
+</table>
+
+<h2>5. AI analysis</h2>
+<h3>a) Free analysis through the Stamp News server (default)</h3>
+<ul>
+<li>The data listed in section 4 is sent to our server (<code>stamp-news-api.stampnews520.workers.dev</code>, run on Cloudflare Workers), which forwards it to Anthropic’s API (<code>api.anthropic.com</code>) and returns the result to your browser.</li>
+<li>Our server does not save the page content or the analysis. It records only error types, never page text.</li>
+<li>To apply the monthly limit, the extension creates a random installation identifier on your device. The server keeps a counter linked to that identifier and the month (deleted automatically after about 40 days) and a daily total for all users (deleted after 3 days). The identifier is not linked to your name, email or account.</li>
+</ul>
+<h3>b) Your own Anthropic API key (optional)</h3>
+<p>If you enter your own Anthropic API key in the settings, our server is not used: the same data is sent directly from your browser to <code>api.anthropic.com</code>, billed to your Anthropic account. Your key is stored only on your device and is never sent to us.</p>
+<p>If the AI analysis is not available (for example, the monthly limit is reached), the extension uses a basic keyword analysis that runs only in your browser.</p>
+
+<h2>6. Where data is stored and for how long</h2>
+<table>
+<thead><tr><th scope="col">Data</th><th scope="col">Where</th><th scope="col">How long</th></tr></thead>
+<tbody>
+<tr><td>Stamps, screenshots, tags, predictions, settings, optional API key, installation identifier</td><td>Your device (Chrome <code>storage.local</code>)</td><td>Until you delete them or uninstall the extension</td></tr>
+<tr><td>Monthly counter per installation identifier</td><td>Our server (Cloudflare)</td><td>About 40 days</td></tr>
+<tr><td>Daily total for all users</td><td>Our server (Cloudflare)</td><td>3 days</td></tr>
+<tr><td>Technical request logs (such as IP address and time)</td><td>Cloudflare and GitHub, as hosting providers</td><td>Short periods set by those providers, for operation and security</td></tr>
+<tr><td>Emails you send us</td><td>Our mailbox</td><td>As long as needed to answer you and follow up</td></tr>
+</tbody>
+</table>
+<p>You can export your Stamps at any time from “My Stamps” as JSON or CSV. The file is created in your browser and saved on your device.</p>
+
+<h2>7. Service providers and international transfers</h2>
+<p>We do not sell, rent or share personal data. We use these providers only to run the service:</p>
+<ul>
+<li><strong>Cloudflare, Inc.</strong> runs our server (Cloudflare Workers).</li>
+<li><strong>Anthropic PBC</strong> generates the AI analysis. Its handling of the data is governed by its commercial terms and privacy policy.</li>
+<li><strong>GitHub, Inc.</strong> hosts the website and this policy (GitHub Pages).</li>
+</ul>
+<p>These providers are based in the United States, so data may be processed outside the European Economic Area. Those transfers rely on the safeguards each provider offers, such as the EU-U.S. Data Privacy Framework or the European Commission’s Standard Contractual Clauses.</p>
+
+<h2>8. The website</h2>
+<p>The Stamp News website uses no cookies, no analytics and no tracking, and loads no content from other servers: fonts, images and video are served from the site itself. It is hosted on GitHub Pages, which may record technical data such as your IP address for security, under <a href="https://docs.github.com/site-policy/privacy-policies/github-general-privacy-statement" rel="noopener">GitHub’s privacy statement</a>.</p>
+
+<h2>9. Your rights</h2>
+<p>You can ask for access to, correction or deletion of your data, restriction of or objection to its processing, and data portability, by writing to <a href="mailto:privacy@stamp-news.com">privacy@stamp-news.com</a>. Most of your data is only on your device, where you control it directly: you can delete Stamps in the extension or uninstall it. Because the installation identifier is random, we cannot link server counters to you unless you tell us your identifier.</p>
+<p>You also have the right to lodge a complaint with a data protection authority. In Spain this is the <a href="https://www.aepd.es" rel="noopener">Agencia Española de Protección de Datos (AEPD)</a>.</p>
+
+<h2>10. Permissions used by the extension</h2>
+<ul>
+<li><code>storage</code>: to save your Stamps, settings, optional API key and installation identifier on your device.</li>
+<li><code>tabs</code> and <code>activeTab</code>: to read the page you are viewing when you open the popup, and to take the screenshot when you stamp it.</li>
+<li><code>contextMenus</code>: to add “Open My Stamps” to the toolbar icon menu.</li>
+<li><code>host_permissions</code> (<code>&lt;all_urls&gt;</code>): so the extension can read the page you choose to stamp on any news site.</li>
 </ul>
 
-<h3 style="font-size:15px;margin-top:16px;">b) Your own Anthropic API key (optional)</h3>
-<p>If you enter your own Anthropic API key in the Extension's Settings panel, the Stamp News
-server is not used. Your key is stored only on your own device (Chrome <code>storage.local</code>),
-is never sent to the developer, and can be removed at any time. The page title, site name, description and
-a short excerpt of the article text (at most 2,000 characters) are then sent directly from your browser to
-<code>api.anthropic.com</code>, billed to your own Anthropic account. From version 2.3.2 the request also states
-the page language, how much of the article was available and whether Stamp News shortened the text, as
-described in a) above.</p>
+<h2>11. Children</h2>
+<p>Stamp News is not directed at children under 14 and does not knowingly process their data.</p>
 
-<p>If the AI analysis is unavailable (for example, the monthly free limit is reached or there is no
-connection), the Extension falls back to a basic, fully offline keyword-based analysis that runs
-only in your browser.</p>
+<h2>12. Changes</h2>
+<p>If this policy changes, the new version will be published at this same address with a new “Last updated” date.</p>
 
-<h2>5. Data sharing</h2>
-<p>The developer of this Extension does not sell, rent, or share any user data with
-third parties, other than sending page content to Anthropic (through Cloudflare) solely to generate
-the AI analysis described above. No analytics or tracking scripts are included in the Extension.</p>
-
-<h2>6. Permissions used and why</h2>
-<ul>
-  <li><code>storage</code> — to save your stamps, your optional API key, the random installation identifier and your CSV export preferences (language and separator) locally on your device.</li>
-  <li><code>contextMenus</code> — to add an "Open My stamps" item to the right-click menu of the toolbar icon.</li>
-  <li><code>tabs</code> / <code>activeTab</code> — to read the title, URL, and
-      content of the tab you are currently viewing when you open the popup.</li>
-  <li><code>host_permissions (&lt;all_urls&gt;)</code> — so the Extension's content
-      script can extract page metadata (title, description, image) on any news site
-      you choose to stamp, without needing to be re-approved for every new site.</li>
-</ul>
-
-<h2>7. Children's privacy</h2>
-<p>This Extension is not directed at children and does not knowingly collect data
-from children.</p>
-
-<h2>8. Changes to this policy</h2>
-<p>If this policy changes, the updated version will be published at this same URL
-with a revised "Last updated" date.</p>
-
-<h2>9. Contact</h2>
-<p>For any questions about this policy, contact: <code>jl.pons.casasnovas@gmail.com</code></p>
-
-<footer>Stamp News — Privacy Policy</footer>
-
-
-</body></html>
+</main>
+<footer>STAMP NEWS · <a href="mailto:privacy@stamp-news.com">privacy@stamp-news.com</a></footer>
+</body>
+</html>
